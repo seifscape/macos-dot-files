@@ -1,3 +1,4 @@
+tap "66hex/frame", "https://github.com/66HEX/homebrew-frame"
 tap "alexsjones/llmfit", "https://github.com/AlexsJones/homebrew-llmfit", trusted: true
 tap "anomalyco/tap"
 tap "aovestdipaperino/tap"
@@ -7,9 +8,11 @@ tap "darrylmorley/whatcable"
 tap "duongductrong/snapzy", "https://github.com/duongductrong/Snapzy", trusted: true
 tap "emergetools/tap"
 tap "ender-wang/tap", trusted: { casks: ["edgemark"] }
+tap "floci-io/floci"
 tap "frankea/whisky"
 tap "gnomeria/tap", "https://github.com/gnomeria/tap.git"
 tap "hasanjafri/tap", trusted: { casks: ["mimer"] }
+tap "herrei/tap"
 tap "iordv/tap", trusted: true
 tap "jesseduffield/lazydocker"
 tap "jundot/omlx", "https://github.com/jundot/omlx", trusted: true
@@ -18,6 +21,7 @@ tap "macpaw/taps", trusted: { casks: ["cleanmymac-cli"] }
 tap "matthewpick/pesto-clipboard"
 tap "microsoft/git", trusted: true
 tap "muxy-app/tap"
+tap "nikgrbn/tap"
 tap "philipparndt/mqtt-analyzer"
 tap "productdevbook/tap", trusted: true
 tap "ricardodantas/tap"
@@ -41,10 +45,14 @@ brew "bat"
 brew "batt"
 # TUI for managing Homebrew, Flatpak, and Mac App Store packages
 brew "bbrew"
+# Lightweight server monitoring with historical data, Docker stats, and alerts
+brew "beszel"
 # Secure and free password manager for all of your devices
 brew "bitwarden-cli"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
+# Modern TUI calendar and task manager
+brew "calcure"
 # Decentralized dependency manager for Cocoa
 brew "carthage"
 # Check Have I Been Pwned and see if it's time for you to change passwords
@@ -59,6 +67,8 @@ brew "container"
 brew "croc"
 # Local searchable memory over the session histories of coding agents
 brew "deja-vu"
+# Tool for exploring each layer in a docker image
+brew "dive"
 # Global DNS propagation checker TUI
 brew "dnsglobe"
 # Disk Usage/Free Utility - a better 'df' alternative
@@ -75,6 +85,14 @@ brew "fastfetch"
 brew "fd"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# Audit git repos for secrets
+brew "gitleaks"
+# Render markdown on the CLI
+brew "glow"
+# OpenGL and OpenGL ES reference compiler for shading languages
+brew "glslang"
+# Task is a task runner/build tool that aims to be simpler and easier to use
+brew "go-task"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # Generate pixel-perfect macOS folder icons in the native style
@@ -107,12 +125,20 @@ brew "hex"
 brew "hister"
 # Improved top (interactive process viewer)
 brew "htop"
+# Command-line interface for self-hosted photo manager Immich
+brew "immich-cli"
 # Command-line invoice generator
 brew "invoice"
 # CLI tool to patch iOS IPA files and their plugins
 brew "ipapatch"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
+# Real-time power consumption monitor for Apple Silicon Macs
+brew "macpow"
+# Create, run, and share large language models (LLMs)
+brew "ollama"
+# Headless PdfCraft CLI and MCP server to create, edit, inspect and fill PDFs
+brew "pdfcraft-cli"
 # Terminal multiplexer
 brew "tmux"
 # Save all your tmux sessions and lazy restore them
@@ -207,6 +233,12 @@ brew "zoxide"
 brew "zsign"
 # High-performance asymmetric lossless compression library
 brew "zxc"
+# A retro terminal music player inspired by Winamp 2.x
+brew "bjarneo/cliamp/cliamp", trusted: true
+# Adds New File, Open Terminal Here and more to Finder's right-click menu
+brew "nikgrbn/tap/finder-menu", trusted: true
+# Official CLI for the Floci local AWS emulator
+brew "floci-io/floci/floci", trusted: true
 # OpenCode V2 - the AI coding agent for the terminal
 brew "anomalyco/tap/opencode-v2", trusted: true
 # Code intelligence tool that builds semantic knowledge graphs from source code
@@ -223,10 +255,14 @@ brew "jesseduffield/lazydocker/lazydocker", trusted: true
 brew "ricardodantas/tap/hazelnut", trusted: true
 # Classic After Dark screen savers emulator
 cask "afterglow"
+# Tiling window manager
+cask "anomaly-spaceman"
 # User-friendly GUI app for Homebrew
 cask "applite"
 # Multi-track audio editor and recorder
 cask "audacity"
+# System and per-app audio capture tool
+cask "audioroute"
 # Invoice manager
 cask "billy"
 # Desktop password and login vault
@@ -245,6 +281,8 @@ cask "claude-code@latest"
 cask "claudebar"
 # Desktop pet that reacts to AI coding agents
 cask "clawd-on-desk"
+# Disk cleaner
+cask "cleeen"
 # Image, video and clipboard optimiser
 cask "clop"
 # OpenAI's coding agent that runs in your terminal
@@ -257,6 +295,8 @@ cask "cyberduck"
 cask "cyd"
 # GUI for Apple's container CLI
 cask "davit"
+# Universal database tool and SQL client
+cask "dbeaver-community"
 # Database version management tool
 cask "dbngin"
 # Temperature and clock screensaver
@@ -267,6 +307,10 @@ cask "devtoys"
 cask "discord"
 # Anti-detect web browser
 cask "donut"
+# Developer platform
+cask "dotnet-sdk"
+# Podcast client
+cask "doughnut"
 # Drag and drop file shelf
 cask "droppy"
 # Cross-platform Text Expander written in Rust
@@ -295,6 +339,10 @@ cask "font-paper-mono"
 cask "font-sauce-code-pro-nerd-font"
 # File-automation app that watches folders and runs rules
 cask "lab421/tap/forel", trusted: true
+# High-performance media conversion utility
+cask "66hex/frame/frame", trusted: true
+# System monitor tool
+cask "ftop"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Free and open-source image editor
@@ -303,18 +351,26 @@ cask "gimp"
 cask "git-credential-manager"
 # Native client for GitHub Copilot
 cask "github-copilot-app"
+# Raw photo editor
+cask "greycard"
 # IRC client
 cask "halloy"
 # Open-source video transcoder
 cask "handbrake-app"
+# Speech to text application
+cask "handy"
 # Open-source desktop AI agent
 cask "hermes-desktop"
 # Homebrew's official GUI
 cask "homebrew-app"
+# Keyboard shortcut conflict detector
+cask "hotkeyclash"
 # Apple tool to create multi-platform icons
 cask "icon-composer"
 # Free and open-source media player
 cask "iina"
+# Tool to optimise images and vector graphics
+cask "image-optimizer"
 # iPhone management application
 cask "imazing"
 # Terminal emulator as alternative to Apple's Terminal app
@@ -324,8 +380,12 @@ cask "krita"
 cask "linear"
 # Customise mouse behavior
 cask "linearmouse"
+# Upscale, denoise and restore photos and video on your own computer
+cask "herrei/tap/localsr", trusted: true
 # Clipboard manager
 cask "maccy"
+# Disk space analyser
+cask "macdirstat"
 # Archive manager
 cask "macpacker"
 # Screenshot and screen recording tool
@@ -334,6 +394,8 @@ cask "macshot"
 cask "macshot-offline"
 # Menu bar toolbox
 cask "mactools"
+# Disk cleaner and storage analyser
+cask "mangodisk"
 # Manage and sync MCP server configurations across AI clients
 cask "mcplinker"
 # Meet, chat, call, and collaborate in just one place
@@ -350,12 +412,16 @@ cask "neodisk"
 cask "network-weather"
 # App to write, plan, collaborate, and get organised
 cask "notion"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
 # Tiling window manager
 cask "omniwm"
 # Local-first, agent-native design tool
 cask "open-design"
 # Open-source design editor compatible with Figma
 cask "openpencil"
+# Screen recorder and demo video editor
+cask "openscreen"
 # Replacement for Docker Desktop
 cask "orbstack"
 # Native GUI for Apple Containers
@@ -366,6 +432,8 @@ cask "osaurus"
 cask "palmier-pro"
 # Utility to uninstall apps and remove leftover files from old/uninstalled apps
 cask "pearcleaner"
+# App uninstaller and disk space cleaner
+cask "peel"
 # Clipboard manager
 cask "matthewpick/pesto-clipboard/pesto-clipboard", trusted: true
 # PostgreSQL client
@@ -386,16 +454,30 @@ cask "pulse"
 cask "puremac"
 # PDF editor for annotation and editing
 cask "revpdf-editor"
+# Record, visualise and measure audio
+cask "rew"
 # Photoshop alternative
 cask "robbietilton-compositor"
+# Screenshot and screen recording tool
+cask "screendrop"
+# Finder sidebar icon customiser
+cask "sidebarfavorites-manager"
 # Manage, sync, and organise AI agent skills across coding tools
 cask "skills-manager"
 # Team communication and collaboration software
 cask "slack"
+# Git client
+cask "smartgit@preview"
 # Native macOS screenshots, recording, annotation, and editing from the menu bar
 cask "duongductrong/snapzy/snapzy"
 # Open-source time tracker
 cask "solidtime"
+# Application to control your PlayStation 4 or PlayStation 5
+cask "sony-ps-remote-play"
+# View Spaces / Virtual Desktops in the menu bar
+cask "spaceman"
+# Configurable menu bar
+cask "stablebar"
 # System monitor for the menu bar
 cask "stats"
 # Native Discord client
@@ -404,12 +486,16 @@ cask "swiftcord"
 cask "tablepro"
 # Lightweight database management tool
 cask "tabularis"
+# Screenshot and screen recording manager
+cask "tendedero"
 # Menu bar manager
 cask "thaw"
 # Customizable timing of breaks
 cask "time-out"
 # Application launcher and command palette
 cask "vicinae"
+# Multimedia player
+cask "vlc"
 # Menu bar toolkit with keep-awake, system monitor and volume mixer
 cask "vorssaint"
 # Menu bar app for USB-C cable diagnostics

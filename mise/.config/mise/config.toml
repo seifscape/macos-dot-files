@@ -1,6 +1,6 @@
 [tools]
 python = "3.14.3"
-uv = "0.11.6"
+uv = "0.13.6"
 ruby = "4.0.7"
 zig = "0.11.0"
 go = "1.24.2"
@@ -9,6 +9,8 @@ tuist = "4.48.1"
 rust = "latest"
 fnox = "latest"
 aube = "latest"
+aws-cli = "2.40.0"
+aws-sam = "1.172.1"
 
 
 [tool_alias]
