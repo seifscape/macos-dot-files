@@ -5,6 +5,7 @@ tap "aovestdipaperino/tap"
 tap "bjarneo/cliamp", trusted: { formulae: ["cliamp"] }
 tap "cameroncooke/axe"
 tap "darrylmorley/whatcable"
+tap "docker/tap"
 tap "duongductrong/snapzy", "https://github.com/duongductrong/Snapzy", trusted: true
 tap "emergetools/tap"
 tap "ender-wang/tap", trusted: { casks: ["edgemark"] }
@@ -24,7 +25,6 @@ tap "muxy-app/tap"
 tap "nikgrbn/tap"
 tap "philipparndt/mqtt-analyzer"
 tap "productdevbook/tap", trusted: true
-tap "ricardodantas/tap"
 tap "tw93/tap", trusted: { formulae: ["mole"] }
 tap "xcodesorg/made", trusted: { formulae: ["xcodes"] }
 # Apple Intelligence from the command-line, with OpenAi-compatible API server
@@ -209,6 +209,8 @@ brew "tealdeer"
 brew "tock"
 # CLI tool that moves files or folder to the trash
 brew "trash"
+# Find and verify credentials
+brew "trufflehog"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
 # Tool for working with usage-spec CLIs
@@ -251,8 +253,6 @@ brew "emergetools/tap/ettrace", trusted: true
 brew "gnomeria/tap/usbtree"
 # A simple terminal UI for docker, written in Go
 brew "jesseduffield/lazydocker/lazydocker", trusted: true
-# Terminal-based automated file organizer inspired by Hazel
-brew "ricardodantas/tap/hazelnut", trusted: true
 # Classic After Dark screen savers emulator
 cask "afterglow"
 # Tiling window manager
@@ -374,6 +374,8 @@ cask "image-optimizer"
 # iPhone management application
 cask "imazing"
 # Terminal emulator as alternative to Apple's Terminal app
+# Container runtime that runs Docker images in a Linux VM
+cask "kiri"
 # Free and open-source painting and sketching program
 cask "krita"
 # App to manage software development and track bugs
@@ -420,6 +422,8 @@ cask "omniwm"
 cask "open-design"
 # Open-source design editor compatible with Figma
 cask "openpencil"
+# AI assistant for research, writing and code review
+cask "openworker"
 # Screen recorder and demo video editor
 cask "openscreen"
 # Replacement for Docker Desktop
@@ -456,8 +460,12 @@ cask "puremac"
 cask "revpdf-editor"
 # Record, visualise and measure audio
 cask "rew"
+# Terminal multiplexer with persistent sessions
+cask "rex-app@snapshot"
 # Photoshop alternative
 cask "robbietilton-compositor"
+# Docker Sandboxes: run coding agents in isolated sandboxes
+cask "docker/tap/sbx"
 # Screenshot and screen recording tool
 cask "screendrop"
 # Finder sidebar icon customiser
@@ -474,8 +482,6 @@ cask "duongductrong/snapzy/snapzy"
 cask "solidtime"
 # Application to control your PlayStation 4 or PlayStation 5
 cask "sony-ps-remote-play"
-# View Spaces / Virtual Desktops in the menu bar
-cask "spaceman"
 # Configurable menu bar
 cask "stablebar"
 # System monitor for the menu bar

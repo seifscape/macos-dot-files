@@ -54,7 +54,7 @@ Modern CLI tools are better than their ancient counterparts. This setup replaces
 | Editor | Neovim (LazyVim + Catppuccin) |
 | Font | JetBrains Mono Nerd Font |
 | Theme | Catppuccin Macchiato |
-| Window Manager | OmniWM (tiling, Hyprland/Niri-inspired) + Spaceman (Spaces in the menu bar) |
+| Window Manager | OmniWM (tiling, Hyprland/Niri-inspired) + Spaceman (tiling WM, anoma.ly) |
 | Menu Bar | StableBar + Thaw (menu bar managers) |
 | Launcher | Vicinae (open-source Raycast replacement) |
 | Runtime Manager | Mise (Node, Python, Go, Ruby, …) |
