@@ -2,10 +2,10 @@ tap "66hex/frame", "https://github.com/66HEX/homebrew-frame"
 tap "alexsjones/llmfit", "https://github.com/AlexsJones/homebrew-llmfit", trusted: true
 tap "anomalyco/tap"
 tap "aovestdipaperino/tap"
-tap "bjarneo/cliamp", trusted: { formulae: ["cliamp"] }
+tap "bjarneo/cliamp"
 tap "cameroncooke/axe"
 tap "darrylmorley/whatcable"
-tap "docker/tap"
+tap "docker/tap", trusted: true
 tap "duongductrong/snapzy", "https://github.com/duongductrong/Snapzy", trusted: true
 tap "emergetools/tap"
 tap "ender-wang/tap", trusted: { casks: ["edgemark"] }
@@ -19,7 +19,6 @@ tap "jesseduffield/lazydocker"
 tap "jundot/omlx", "https://github.com/jundot/omlx", trusted: true
 tap "lab421/tap"
 tap "macpaw/taps", trusted: { casks: ["cleanmymac-cli"] }
-tap "matthewpick/pesto-clipboard"
 tap "microsoft/git", trusted: true
 tap "muxy-app/tap"
 tap "nikgrbn/tap"
@@ -65,6 +64,8 @@ brew "cloudflare-speed-cli"
 brew "container"
 # Securely send things from one computer to another
 brew "croc"
+# Curl build that makes HTTP requests look like they came from a real browser
+brew "curl-impersonate"
 # Local searchable memory over the session histories of coding agents
 brew "deja-vu"
 # Tool for exploring each layer in a docker image
@@ -85,14 +86,6 @@ brew "fastfetch"
 brew "fd"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
-# Audit git repos for secrets
-brew "gitleaks"
-# Render markdown on the CLI
-brew "glow"
-# OpenGL and OpenGL ES reference compiler for shading languages
-brew "glslang"
-# Task is a task runner/build tool that aims to be simpler and easier to use
-brew "go-task"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # Generate pixel-perfect macOS folder icons in the native style
@@ -113,16 +106,22 @@ brew "git-lfs"
 brew "git-pkgs"
 # Git LFS plugin that uploads and downloads using the Xet protocol
 brew "git-xet"
+# Audit git repos for secrets
+brew "gitleaks"
 # Blazing fast terminal-ui for git written in rust
 brew "gitui"
 # Open-source GitLab command-line tool
 brew "glab"
+# Render markdown on the CLI
+brew "glow"
+# OpenGL and OpenGL ES reference compiler for shading languages
+brew "glslang"
+# Task is a task runner/build tool that aims to be simpler and easier to use
+brew "go-task"
 # TUI and CLI that unifies every package manager on the system
 brew "gpk"
 # Futuristic take on hexdump
 brew "hex"
-# Self-hosted search engine for your browsing history
-brew "hister"
 # Improved top (interactive process viewer)
 brew "htop"
 # Command-line interface for self-hosted photo manager Immich
@@ -133,12 +132,6 @@ brew "invoice"
 brew "ipapatch"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
-# Real-time power consumption monitor for Apple Silicon Macs
-brew "macpow"
-# Create, run, and share large language models (LLMs)
-brew "ollama"
-# Headless PdfCraft CLI and MCP server to create, edit, inspect and fill PDFs
-brew "pdfcraft-cli"
 # Terminal multiplexer
 brew "tmux"
 # Save all your tmux sessions and lazy restore them
@@ -149,10 +142,14 @@ brew "lazycontainer"
 brew "lazygit"
 # Terminal UI for rsync, written in Rust
 brew "lazyrsync"
+# Passive leak enumeration tool
+brew "leaker"
 # YAML Parser
 brew "libyaml"
 # Find what models run on your hardware
 brew "llmfit"
+# Real-time power consumption monitor for Apple Silicon Macs
+brew "macpow"
 # Apple Silicon Monitor Top written in Go Lang
 brew "mactop"
 # Mac App Store command-line interface
@@ -173,10 +170,16 @@ brew "models"
 brew "mole"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
+# Self-hosted search engine for your browsing history
+brew "nogon"
 # Headless browser for AI agents and web scraping
 brew "obscura"
+# Create, run, and share large language models (LLMs)
+brew "ollama"
 # Sliding, tiling window manager for MacOS
 brew "paneru"
+# Headless PdfCraft CLI and MCP server to create, edit, inspect and fill PDFs
+brew "pdfcraft-cli"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
 # Terminal UI showing which processes are using TCP and UDP ports
@@ -187,8 +190,6 @@ brew "procs"
 brew "rclone"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
-# CLI proxy to minimize LLM token consumption
-brew "rtk"
 # Fast, configurable, shell plugin manager
 brew "sheldon"
 # Cross-shell prompt for astronauts
@@ -209,10 +210,10 @@ brew "tealdeer"
 brew "tock"
 # CLI tool that moves files or folder to the trash
 brew "trash"
-# Find and verify credentials
-brew "trufflehog"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Find and verify credentials
+brew "trufflehog"
 # Tool for working with usage-spec CLIs
 brew "usage"
 # Internet file retriever
@@ -235,24 +236,24 @@ brew "zoxide"
 brew "zsign"
 # High-performance asymmetric lossless compression library
 brew "zxc"
-# A retro terminal music player inspired by Winamp 2.x
-brew "bjarneo/cliamp/cliamp", trusted: true
-# Adds New File, Open Terminal Here and more to Finder's right-click menu
-brew "nikgrbn/tap/finder-menu", trusted: true
-# Official CLI for the Floci local AWS emulator
-brew "floci-io/floci/floci", trusted: true
 # OpenCode V2 - the AI coding agent for the terminal
 brew "anomalyco/tap/opencode-v2", trusted: true
 # Code intelligence tool that builds semantic knowledge graphs from source code
 brew "aovestdipaperino/tap/tokensave", trusted: true
+# A retro terminal music player inspired by Winamp 2.x
+brew "bjarneo/cliamp/cliamp", trusted: true
 # CLI tool for interacting with iOS Simulators via accessibility and HID APIs
 brew "cameroncooke/axe/axe", trusted: true
 # Easily and accurately profile iOS apps
 brew "emergetools/tap/ettrace", trusted: true
+# Official CLI for the Floci local AWS emulator
+brew "floci-io/floci/floci", trusted: true
 # Live USB device tree in your terminal
 brew "gnomeria/tap/usbtree"
 # A simple terminal UI for docker, written in Go
 brew "jesseduffield/lazydocker/lazydocker", trusted: true
+# Adds New File, Open Terminal Here and more to Finder's right-click menu
+brew "nikgrbn/tap/finder-menu", trusted: true
 # Classic After Dark screen savers emulator
 cask "afterglow"
 # Tiling window manager
@@ -265,12 +266,14 @@ cask "audacity"
 cask "audioroute"
 # Invoice manager
 cask "billy"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # 3D creation suite
 cask "blender"
 # Terminal emulator
 cask "canario"
+# Desktop app for coding agents
+cask "capy"
 # OpenAI's official ChatGPT desktop app
 cask "chatgpt"
 # Anthropic's official Claude AI desktop app
@@ -285,8 +288,12 @@ cask "clawd-on-desk"
 cask "cleeen"
 # Image, video and clipboard optimiser
 cask "clop"
+# Two-pane file manager
+cask "cmdr"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
+# Reverse-engineering and app rebuilding tool
+cask "craft-anything"
 # Menu bar display manager: DDC brightness, HiDPI, presets, virtual displays
 cask "crisp"
 # Server and cloud storage browser
@@ -317,25 +324,45 @@ cask "droppy"
 cask "espanso"
 # Collaborative team software
 cask "figma"
+# Video editor
+cask "filmcraft"
 # Per-application volume mixer, equalizer, and audio router
 cask "finetune"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Geometric sans serif used in Google’s products and interfaces
 cask "font-google-sans"
+# Geometric sans serif typeface with variable weight and width
 cask "font-google-sans-flex"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Type family for source code designed by David Jonathan Ross
 cask "font-input"
+# Geometric coding typeface based on Iosevka
 cask "font-ioskeley-mono"
+# Iosevka-based terminal typeface with Nerd Fonts icons
 cask "font-ioskeley-mono-term-nerd-font"
+# Programming typeface combining JetBrains Mono and Maple Mono
 cask "font-jetbrains-maple-mono"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Monospaced typeface for Latin, Greek and Cyrillic
 cask "font-lilex"
+# Lilex patched with Nerd Fonts developer icons
 cask "font-lilex-nerd-font"
+# Monospaced coding font with programming ligatures
 cask "font-maple-mono"
+# Monospaced coding font with Nerd Fonts icons
 cask "font-maple-mono-nf"
+# Monofur patched with Nerd Fonts developer icons
 cask "font-monofur-nerd-font"
+# Sans serif typeface designed for Nebula’s visual identity
 cask "font-nebula-sans"
+# Monospaced typeface from Paper Design with a variable weight axis
 cask "font-paper-mono"
+# Source Code Pro patched with Nerd Fonts developer icons
 cask "font-sauce-code-pro-nerd-font"
 # File-automation app that watches folders and runs rules
 cask "lab421/tap/forel", trusted: true
@@ -373,7 +400,6 @@ cask "iina"
 cask "image-optimizer"
 # iPhone management application
 cask "imazing"
-# Terminal emulator as alternative to Apple's Terminal app
 # Container runtime that runs Docker images in a Linux VM
 cask "kiri"
 # Free and open-source painting and sketching program
@@ -398,12 +424,10 @@ cask "macshot-offline"
 cask "mactools"
 # Disk cleaner and storage analyser
 cask "mangodisk"
-# Manage and sync MCP server configurations across AI clients
-cask "mcplinker"
 # Meet, chat, call, and collaborate in just one place
 cask "microsoft-teams"
-# Open-source download manager
-cask "motrix@beta"
+# SSH and SFTP client
+cask "motty"
 # MQTT client for monitoring and debugging MQTT brokers
 cask "philipparndt/mqtt-analyzer/mqtt-analyzer", trusted: true
 # Terminal multiplexer
@@ -412,20 +436,24 @@ cask "muxy-app/tap/muxy", trusted: true
 cask "neodisk"
 # Network diagnostics tool
 cask "network-weather"
+# Personal AI agent
+cask "nod"
 # App to write, plan, collaborate, and get organised
 cask "notion"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
+# Screen capture and recording tool
+cask "ohmyshot"
 # Tiling window manager
 cask "omniwm"
 # Local-first, agent-native design tool
 cask "open-design"
 # Open-source design editor compatible with Figma
 cask "openpencil"
-# AI assistant for research, writing and code review
-cask "openworker"
 # Screen recorder and demo video editor
 cask "openscreen"
+# AI assistant for research, writing and code review
+cask "openworker"
 # Replacement for Docker Desktop
 cask "orbstack"
 # Native GUI for Apple Containers
@@ -438,8 +466,6 @@ cask "palmier-pro"
 cask "pearcleaner"
 # App uninstaller and disk space cleaner
 cask "peel"
-# Clipboard manager
-cask "matthewpick/pesto-clipboard/pesto-clipboard", trusted: true
 # PostgreSQL client
 cask "pgen"
 # Image editor
@@ -464,8 +490,8 @@ cask "rew"
 cask "rex-app@snapshot"
 # Photoshop alternative
 cask "robbietilton-compositor"
-# Docker Sandboxes: run coding agents in isolated sandboxes
-cask "docker/tap/sbx"
+# Build, run, and govern agents across the software development lifecycle
+cask "docker/tap/sbx", trusted: true
 # Screenshot and screen recording tool
 cask "screendrop"
 # Finder sidebar icon customiser
@@ -476,8 +502,10 @@ cask "skills-manager"
 cask "slack"
 # Git client
 cask "smartgit@preview"
-# Native macOS screenshots, recording, annotation, and editing from the menu bar
+# Native screenshots, recording, annotation, and editing from the menu bar
 cask "duongductrong/snapzy/snapzy"
+# Animated weather effects on the desktop
+cask "snowhush"
 # Open-source time tracker
 cask "solidtime"
 # Application to control your PlayStation 4 or PlayStation 5
@@ -486,10 +514,10 @@ cask "sony-ps-remote-play"
 cask "stablebar"
 # System monitor for the menu bar
 cask "stats"
-# Native Discord client
-cask "swiftcord"
 # Native database client for many database types
 cask "tablepro"
+# Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files
+cask "tabletist"
 # Lightweight database management tool
 cask "tabularis"
 # Screenshot and screen recording manager
@@ -498,6 +526,8 @@ cask "tendedero"
 cask "thaw"
 # Customizable timing of breaks
 cask "time-out"
+# Hand on a stick for pointing at things on the screen
+cask "tinyhand"
 # Application launcher and command palette
 cask "vicinae"
 # Multimedia player
@@ -512,6 +542,8 @@ cask "frankea/whisky/whisky", trusted: true
 cask "xcodes-app"
 # REST, GraphQL and gRPC client
 cask "yaak"
+# Clipboard manager
+cask "yuzeguitarist-deck"
 # Multiplayer code editor
 cask "zed"
 mas "CodeCows", id: 1176112058
@@ -538,6 +570,7 @@ mas "Linearity Curve", id: 1219074514
 mas "Linkwarden for Safari", id: 6763451006
 mas "Localiji", id: 6467663963
 mas "Localization Buddy", id: 6503285923
+mas "Localizr", id: 6736450753
 mas "Magnet", id: 441258766
 mas "Microsoft Outlook", id: 985367838
 mas "Numbers", id: 361304891
@@ -670,3 +703,5 @@ go "cmd/gofmt"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"
 uv "justx"
+uv "piper-tts"
+uv "pyright"
