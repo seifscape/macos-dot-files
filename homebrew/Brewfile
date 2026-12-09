@@ -426,6 +426,8 @@ cask "mactools"
 cask "mangodisk"
 # Meet, chat, call, and collaborate in just one place
 cask "microsoft-teams"
+# Open-source download manager
+cask "motrix"
 # SSH and SFTP client
 cask "motty"
 # MQTT client for monitoring and debugging MQTT brokers
