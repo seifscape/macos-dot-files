@@ -498,8 +498,6 @@ cask "docker/tap/sbx", trusted: true
 cask "screendrop"
 # Finder sidebar icon customiser
 cask "sidebarfavorites-manager"
-# Manage, sync, and organise AI agent skills across coding tools
-cask "skills-manager"
 # Team communication and collaboration software
 cask "slack"
 # Git client
