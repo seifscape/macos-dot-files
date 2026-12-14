@@ -414,8 +414,6 @@ cask "linear"
 cask "linearmouse"
 # Upscale, denoise and restore photos and video on your own computer
 cask "herrei/tap/localsr", trusted: true
-# Clipboard manager
-cask "maccy"
 # Disk space analyser
 cask "macdirstat"
 # Archive manager
