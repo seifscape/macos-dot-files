@@ -58,6 +58,8 @@ brew "carthage"
 brew "checkpwn"
 # Manage your dotfiles across multiple diverse machines, securely
 brew "chezmoi"
+# Official CLI for the Cloudflare API and developer platform
+brew "cloudflare-cli"
 # Cloudflare-based speed test with optional TUI
 brew "cloudflare-speed-cli"
 # Create and run Linux containers using lightweight virtual machines
@@ -132,6 +134,12 @@ brew "invoice"
 brew "ipapatch"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
+# GitHub-style terminal Markdown viewer with big headings, diagrams, and math
+brew "mddog"
+# Develop and deploy code with zero configuration
+brew "railway"
+# JSON processor compatible with jq, built on simdjson
+brew "simdjson/tap/sjq"
 # Terminal multiplexer
 brew "tmux"
 # Save all your tmux sessions and lazy restore them
@@ -174,8 +182,6 @@ brew "neovim"
 brew "nogon"
 # Headless browser for AI agents and web scraping
 brew "obscura"
-# Create, run, and share large language models (LLMs)
-brew "ollama"
 # Sliding, tiling window manager for MacOS
 brew "paneru"
 # Headless PdfCraft CLI and MCP server to create, edit, inspect and fill PDFs
@@ -436,8 +442,6 @@ cask "muxy-app/tap/muxy", trusted: true
 cask "neodisk"
 # Network diagnostics tool
 cask "network-weather"
-# Personal AI agent
-cask "nod"
 # App to write, plan, collaborate, and get organised
 cask "notion"
 # Knowledge base that works on top of a local folder of plain text Markdown files
@@ -452,8 +456,6 @@ cask "open-design"
 cask "openpencil"
 # Screen recorder and demo video editor
 cask "openscreen"
-# AI assistant for research, writing and code review
-cask "openworker"
 # Replacement for Docker Desktop
 cask "orbstack"
 # Native GUI for Apple Containers
@@ -487,7 +489,7 @@ cask "revpdf-editor"
 # Record, visualise and measure audio
 cask "rew"
 # Terminal multiplexer with persistent sessions
-cask "rex-app@snapshot"
+cask "rex-app"
 # Photoshop alternative
 cask "robbietilton-compositor"
 # Build, run, and govern agents across the software development lifecycle
