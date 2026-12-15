@@ -41,7 +41,7 @@ command_timeout = 3000
 palette = "catppuccin_frappe"
 
 [fill]
-symbol = "·"
+symbol = " "
 style = "fg:surface2"
 
 [os]
