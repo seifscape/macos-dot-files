@@ -73,8 +73,9 @@ procs   tldr    ripgrep fd      jq
 
 | Tool | Purpose |
 |------|---------|
-| `mactop` | macOS system monitor (htop-style) |
+| `mactop` | Real-time CPU/GPU/ANE, power and temperature monitor (`gpu`, `mtop`) |
 | `macpow` | Real-time power consumption monitor |
+| `btop` | Processes, memory, disk and network, plus an Apple GPU box (`top`, then `5`) |
 | `batt` | Battery health + charging limit management |
 
 ### Files & Transfer

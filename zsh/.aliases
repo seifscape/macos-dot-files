@@ -119,6 +119,7 @@ if [[ $OSTYPE == darwin* ]]; then
 
   # --------- Apple Silicon monitors ---------
   alias battery='batt'
+  alias gpu='mactop'
   alias mtop='mactop'
   alias gdu='gdu-go'                                         # Homebrew renames gdu to avoid coreutils
 
