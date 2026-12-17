@@ -397,8 +397,6 @@ cask "halloy"
 cask "handbrake-app"
 # Speech to text application
 cask "handy"
-# Open-source desktop AI agent
-cask "hermes-desktop"
 # Homebrew's official GUI
 cask "homebrew-app"
 # Keyboard shortcut conflict detector
