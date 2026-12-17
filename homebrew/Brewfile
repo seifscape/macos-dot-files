@@ -443,6 +443,8 @@ cask "motty"
 cask "philipparndt/mqtt-analyzer/mqtt-analyzer", trusted: true
 # Terminal multiplexer
 cask "muxy-app/tap/muxy", trusted: true
+# Power management and monitoring for Apple Mx processors
+cask "mx-power-gadget"
 # Read-only disk space visualiser
 cask "neodisk"
 # Network diagnostics tool
