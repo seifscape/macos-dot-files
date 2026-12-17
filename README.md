@@ -73,7 +73,6 @@ procs   tldr    ripgrep fd      jq
 
 | Tool | Purpose |
 |------|---------|
-| `asitop` | Real-time CPU/GPU/ANE performance monitor |
 | `mactop` | macOS system monitor (htop-style) |
 | `macpow` | Real-time power consumption monitor |
 | `batt` | Battery health + charging limit management |

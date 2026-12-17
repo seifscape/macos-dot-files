@@ -24,6 +24,7 @@ tap "muxy-app/tap"
 tap "nikgrbn/tap"
 tap "philipparndt/mqtt-analyzer"
 tap "productdevbook/tap", trusted: true
+tap "simdjson/tap"
 tap "tw93/tap", trusted: { formulae: ["mole"] }
 tap "xcodesorg/made", trusted: { formulae: ["xcodes"] }
 # Apple Intelligence from the command-line, with OpenAi-compatible API server
@@ -32,8 +33,6 @@ brew "apfel"
 brew "aria2"
 # App Store Connect CLI to manage apps, versions, and screenshots
 brew "asccli"
-# Perf monitoring CLI tool for Apple Silicon
-brew "asitop"
 # Improved shell history for zsh, bash, fish and nushell
 brew "atuin"
 # Headless iOS Simulator manager and host-side input injection for iOS 26
@@ -68,6 +67,8 @@ brew "container"
 brew "croc"
 # Curl build that makes HTTP requests look like they came from a real browser
 brew "curl-impersonate"
+# Vulnerability scanner for JavaScript and TypeScript dependencies
+brew "cve-lite-cli"
 # Local searchable memory over the session histories of coding agents
 brew "deja-vu"
 # Tool for exploring each layer in a docker image
@@ -134,12 +135,6 @@ brew "invoice"
 brew "ipapatch"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
-# GitHub-style terminal Markdown viewer with big headings, diagrams, and math
-brew "mddog"
-# Develop and deploy code with zero configuration
-brew "railway"
-# JSON processor compatible with jq, built on simdjson
-brew "simdjson/tap/sjq"
 # Terminal multiplexer
 brew "tmux"
 # Save all your tmux sessions and lazy restore them
@@ -164,6 +159,8 @@ brew "mactop"
 brew "mas"
 # Transparent proxy and TUI for debugging MCP traffic
 brew "mcpsnoop"
+# GitHub-style terminal Markdown viewer with big headings, diagrams, and math
+brew "mddog"
 # TUI for tracking home projects, maintenance schedules, appliances and quotes
 brew "micasa"
 # Dependency manager that installs and runs Swift command-line tool packages
@@ -192,12 +189,16 @@ brew "pipx"
 brew "portop"
 # Modern replacement for ps written in Rust
 brew "procs"
+# Develop and deploy code with zero configuration
+brew "railway"
 # Rsync for cloud storage
 brew "rclone"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Fast, configurable, shell plugin manager
 brew "sheldon"
+# Tool for building Swift apps for Android
+brew "skip"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
@@ -212,6 +213,8 @@ brew "tailcat"
 brew "taproom"
 # Very fast implementation of tldr in Rust
 brew "tealdeer"
+# World clock for the terminal with a day and night map and a 24-hour timeline
+brew "terrahour"
 # Powerful time tracking tool for the command-line
 brew "tock"
 # CLI tool that moves files or folder to the trash
@@ -260,8 +263,12 @@ brew "gnomeria/tap/usbtree"
 brew "jesseduffield/lazydocker/lazydocker", trusted: true
 # Adds New File, Open Terminal Here and more to Finder's right-click menu
 brew "nikgrbn/tap/finder-menu", trusted: true
+# JSON processor compatible with jq, built on simdjson
+brew "simdjson/tap/sjq", trusted: true
 # Classic After Dark screen savers emulator
 cask "afterglow"
+# Tools for building Android applications
+cask "android-studio"
 # Tiling window manager
 cask "anomaly-spaceman"
 # User-friendly GUI app for Homebrew
@@ -530,6 +537,8 @@ cask "tinyhand"
 cask "vicinae"
 # Multimedia player
 cask "vlc"
+# Virtual machine manager
+cask "vmpal"
 # Menu bar toolkit with keep-awake, system monitor and volume mixer
 cask "vorssaint"
 # Menu bar app for USB-C cable diagnostics
@@ -700,6 +709,7 @@ go "cmd/go"
 go "cmd/gofmt"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"
+cargo "sqlx-cli"
 uv "justx"
 uv "piper-tts"
 uv "pyright"
