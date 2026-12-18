@@ -71,7 +71,6 @@ brew trust --tap \
   macpaw/taps \
   marcvig/tap \
   microsoft/git \
-  muxy-app/tap \
   productdevbook/tap \
   ricardodantas/tap \
   steipete/tap \
