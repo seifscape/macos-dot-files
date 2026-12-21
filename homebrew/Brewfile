@@ -68,6 +68,8 @@ brew "croc"
 brew "curl-impersonate"
 # Vulnerability scanner for JavaScript and TypeScript dependencies
 brew "cve-lite-cli"
+# Command-line tools for PDFs
+brew "darkline-cli"
 # Local searchable memory over the session histories of coding agents
 brew "deja-vu"
 # Tool for exploring each layer in a docker image
@@ -320,6 +322,8 @@ cask "crisp"
 cask "cyberduck"
 # Archive and delete your data on social media platforms
 cask "cyd"
+# PDF reader and editor
+cask "darkline"
 # Universal database tool and SQL client
 cask "dbeaver-community"
 # Database version management tool
@@ -328,6 +332,8 @@ cask "dbngin"
 cask "degr"
 # Utilities designed to make common development tasks easier
 cask "devtoys"
+# Git diff viewer and commit tool
+cask "diffcode"
 # Voice and text chat software
 cask "discord"
 # Anti-detect web browser
@@ -532,6 +538,8 @@ cask "tablepro"
 cask "tabletist"
 # Lightweight database management tool
 cask "tabularis"
+# Music player
+cask "tauon"
 # Screenshot and screen recording manager
 cask "tendedero"
 # Menu bar manager
