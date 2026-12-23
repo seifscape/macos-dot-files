@@ -48,6 +48,8 @@ brew "beszel"
 brew "bitwarden-cli"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
+# Extract files from Microsoft cabinet files
+brew "cabextract"
 # Modern TUI calendar and task manager
 brew "calcure"
 # Decentralized dependency manager for Cocoa
@@ -72,6 +74,8 @@ brew "cve-lite-cli"
 brew "darkline-cli"
 # Local searchable memory over the session histories of coding agents
 brew "deja-vu"
+# Syntax-highlighting pager for git and diff output
+brew "git-delta"
 # Git diff pager based on delta but with a file tree
 brew "diffnav"
 # Tool for exploring each layer in a docker image
@@ -98,14 +102,14 @@ brew "imagemagick"
 brew "folderify"
 # Command-line fuzzy finder written in Go
 brew "fzf"
+# Windows installer (.MSI) tool
+brew "gcab"
 # Disk usage analyzer with console interface written in Go
 brew "gdu"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
 brew "git"
-# Syntax-highlighting pager for git and diff output
-brew "git-delta"
 # Git extension for versioning large files
 brew "git-lfs"
 # Track package dependencies across git history
@@ -176,6 +180,8 @@ brew "mkcert"
 brew "models"
 # Deep clean and optimize your Mac
 brew "mole"
+# Windows installer (.MSI) tool
+brew "msitools"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
 # Self-hosted search engine for your browsing history
@@ -254,6 +260,8 @@ brew "zsign"
 brew "zxc"
 # OpenCode V2 - the AI coding agent for the terminal
 brew "anomalyco/tap/opencode-v2", trusted: true
+# Public URLs for local services, end-to-end encrypted
+brew "anomalyco/tap/opentunnel", trusted: true
 # Code intelligence tool that builds semantic knowledge graphs from source code
 brew "aovestdipaperino/tap/tokensave", trusted: true
 # A retro terminal music player inspired by Winamp 2.x
