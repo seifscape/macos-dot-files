@@ -17,7 +17,7 @@ fi
 
 # ── stow packages ─────────────────────────────────────────────────────────
 PACKAGES=(zsh git nvim delta starship ghostty scripts homebrew btop atuin tmux gh-dash mise sheldon
-          omniwm vicinae aube fastfetch superfile cliamp)
+          omniwm vicinae keyboardcowboy aube fastfetch superfile cliamp)
 
 for pkg in "${PACKAGES[@]}"; do
   if [ -d "$DOTFILES_DIR/$pkg" ]; then
@@ -32,7 +32,7 @@ done
 # A package folder that is not listed in PACKAGES above is silently never
 # stowed. Warn so a newly added config cannot go unnoticed. NOT_PACKAGES
 # lists directories that intentionally live here without being deployed.
-NOT_PACKAGES=(screenshots .claude .git)
+NOT_PACKAGES=(screenshots openphy .claude .git)
 
 for dir in "$DOTFILES_DIR"/*(/N) "$DOTFILES_DIR"/.*(/N); do
   name="${dir:t}"

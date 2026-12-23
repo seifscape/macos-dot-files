@@ -1,0 +1,1257 @@
+[
+  {
+    "groups": [
+      {
+        "color": "#EB5545",
+        "id": "DDD34395-F8F1-4D17-9E83-3677E035BECB",
+        "name": "Automation",
+        "symbol": "autostartstop"
+      },
+      {
+        "color": "#F2A23C",
+        "id": "7E831E95-348B-4F68-B350-B1789509F196",
+        "name": "Applications",
+        "symbol": "app.dashed",
+        "workflows": [
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.apple.finder",
+                    "bundleName": "Finder",
+                    "displayName": "Finder",
+                    "path": "/System/Library/CoreServices/Finder.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "7C2E0448-6FAC-4E20-A171-55383D86FE7D",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "FDB224F8-11B0-4081-80CE-BB1A5A42B94B",
+            "name": "Switch to Finder",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "3797A627-EBEA-42F6-B3C6-F2F6DE0828A6",
+                    "key": "F",
+                    "modifiers": [
+                      "fn"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.apple.dt.Xcode",
+                    "bundleName": "Sketch",
+                    "displayName": "Sketch",
+                    "path": "/Applications/Xcode.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "F9C0CF6E-EBA8-4847-84B1-00C47E23D280",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "C801E6C7-65F2-4BE6-BF42-4F25F5984184",
+            "name": "Switch to Xcode",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "FE249134-C2BF-422B-9A04-244AAB2EE1CF",
+                    "key": "E",
+                    "modifiers": [
+                      "fn"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.apple.Terminal",
+                    "bundleName": "Terminal",
+                    "displayName": "Terminal",
+                    "path": "/System/Applications/Utilities/Terminal.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "E13432D7-DD5E-41EE-8631-19720AD58E21",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "1F03D9B6-A18B-4328-8319-7FA9F37F18F0",
+            "name": "Switch to Terminal",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "CFB65386-4A53-4A46-961F-20BF95FF5659",
+                    "key": "T",
+                    "modifiers": [
+                      "fn"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.apple.Safari",
+                    "bundleName": "Safari",
+                    "displayName": "Safari",
+                    "path": "/Applications/Safari.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "5EA87A2A-234A-4BE9-85EA-342C75587A02",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "B18CAB40-185F-436E-8421-1D05CEFFC4A3",
+            "name": "Switch to Safari",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "767FB5BC-0C81-4216-A954-2A44E6BAE18D",
+                    "key": "S",
+                    "modifiers": [
+                      "fn"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.apple.systempreferences",
+                    "bundleName": "System Settings",
+                    "displayName": "System Settings",
+                    "path": "/System/Applications/System Settings.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "5A7E0A70-0C89-4685-B88E-D074CA167F51",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "ECF67250-AAB9-4D7B-9407-D59EBDEEF843",
+            "name": "Open System Settings",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "1D194CE5-28D8-435B-8AEA-6CB7359902CC",
+                    "key": ",",
+                    "modifiers": [
+                      "fn"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "color": "#F9D64A",
+        "id": "3E1FA5C2-D87A-4A3D-8A43-E8FE4002BC0D",
+        "name": "AppleScripts",
+        "symbol": "applescript",
+        "workflows": [
+          {
+            "commands": [
+              {
+                "scriptCommand": {
+                  "kind": {
+                    "appleScript": {
+                      "variant": {
+                        "regular": {}
+                      }
+                    }
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "4C1145FB-B166-4A64-A768-B6C7F7B438CD",
+                    "name": "Show note"
+                  },
+                  "source": {
+                    "inline": {
+                      "_0": "tell application \"Notes\"\n    show note \"awesome note\"\nend tell"
+                    }
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "0AFC9E6F-577B-40EE-9ED0-25B7F6A03995",
+            "name": "Open a specific note"
+          }
+        ]
+      },
+      {
+        "color": "#6BD35F",
+        "id": "46337815-A204-44A8-85AB-4694885EE458",
+        "name": "Files & Folders",
+        "symbol": "folder",
+        "workflows": [
+          {
+            "commands": [
+              {
+                "openCommand": {
+                  "meta": {
+                    "enabled": true,
+                    "id": "0BA277FD-7DB8-44CC-8195-A18C4A9F5350",
+                    "name": ""
+                  },
+                  "path": "/Users/seifkobrosly"
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "FBA13437-46BB-4A78-B8C2-FB405D0AACF3",
+            "name": "Open Home folder",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "4BBB27AE-506B-4B04-87F8-A0BF77A02C29",
+                    "key": "H",
+                    "modifiers": [
+                      "fn"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "openCommand": {
+                  "meta": {
+                    "enabled": true,
+                    "id": "B5843133-9B19-48A2-96BB-DE8BD072C7D4",
+                    "name": ""
+                  },
+                  "path": "/Users/seifkobrosly/Documents"
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "5640FAB0-1D44-4A2B-AC6C-EDAD5539F543",
+            "name": "Open Documents folder",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": []
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "openCommand": {
+                  "meta": {
+                    "enabled": true,
+                    "id": "E8C4CFB1-AD66-44F9-9244-25C173BF32B9",
+                    "name": ""
+                  },
+                  "path": "/Users/seifkobrosly/Downloads"
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "1DC6D172-2A72-4ADB-B4C4-F135AA9E1B2C",
+            "name": "Open Downloads folder",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": []
+              }
+            }
+          }
+        ]
+      },
+      {
+        "color": "#3984F7",
+        "id": "7833146C-74BB-4116-B192-CD390BC6D6A8",
+        "name": "Rebinding",
+        "symbol": "app.connected.to.app.below.fill",
+        "workflows": [
+          {
+            "commands": [
+              {
+                "keyboardCommand": {
+                  "kind": {
+                    "key": {
+                      "command": {
+                        "iterations": 1,
+                        "keyboardShortcuts": [
+                          {
+                            "id": "1C737D8F-115C-4B73-A982-E7F694305CD3",
+                            "key": "←"
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "B82173D2-F82D-4606-9EA3-9632E22ABE89",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "execution": "concurrent",
+            "id": "FA217794-78E5-4227-B0CF-35FB790B9443",
+            "name": "Vim bindings H to ←",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "C3A3E9DB-DF86-4847-BF4A-947E326C60F1",
+                    "key": "H",
+                    "modifiers": [
+                      "~"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "keyboardCommand": {
+                  "kind": {
+                    "key": {
+                      "command": {
+                        "iterations": 1,
+                        "keyboardShortcuts": [
+                          {
+                            "id": "1C8CF2BF-5AAC-4EA2-AEAB-2E42E71D8934",
+                            "key": "↓"
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "7994D0D4-3DC0-46EC-921B-A0909E5DBFCC",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "execution": "concurrent",
+            "id": "3813D791-7CDC-47DC-AE56-092FB6301CB5",
+            "name": "Vim bindings J to ↓",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "B584B183-288A-4893-9091-1740E39B023B",
+                    "key": "J",
+                    "modifiers": [
+                      "~"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "keyboardCommand": {
+                  "kind": {
+                    "key": {
+                      "command": {
+                        "iterations": 1,
+                        "keyboardShortcuts": [
+                          {
+                            "id": "6B8ECDE0-8529-4D89-A511-A2B7F833C1C3",
+                            "key": "↑"
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "E6EA7FC9-CCC0-4F1E-AF7A-2251C5381FEA",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "execution": "concurrent",
+            "id": "D419EAF5-7333-4D96-99F3-9681F1328E2D",
+            "name": "Vim bindings K to ↑",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "A98A2D8A-2ACE-452A-ACE8-A7D0EFB49328",
+                    "key": "K",
+                    "modifiers": [
+                      "~"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "keyboardCommand": {
+                  "kind": {
+                    "key": {
+                      "command": {
+                        "iterations": 1,
+                        "keyboardShortcuts": [
+                          {
+                            "id": "09621ED6-2D63-4142-A266-4B57FA59C636",
+                            "key": "→"
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "7C71E179-F128-4766-9BE2-A66B78C8B42C",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "execution": "concurrent",
+            "id": "70FE3096-FF6A-463D-AB99-DF81A2A77B87",
+            "name": "Vim bindings L to →",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "2C434F62-A1CE-4DCF-9F61-7D88DB15A4B9",
+                    "key": "L",
+                    "modifiers": [
+                      "~"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "color": "#B263EA",
+        "id": "D7F90626-3D24-438E-A6B5-BD6B221B932A",
+        "name": "Shortcuts",
+        "symbol": "flowchart"
+      },
+      {
+        "color": "#5D5FDE",
+        "id": "F7A4CD85-FE64-4657-8FD2-65DEEAA1B099",
+        "name": "ShellScripts",
+        "symbol": "terminal"
+      },
+      {
+        "color": "#A78F6D",
+        "id": "A36C8AE6-39AC-4227-A38E-1E0AC1E8A743",
+        "name": "System",
+        "symbol": "laptopcomputer"
+      },
+      {
+        "color": "#98989D",
+        "id": "B3F39668-9FE2-4DEE-BD45-CD7959849F2F",
+        "name": "Websites",
+        "symbol": "safari",
+        "workflows": [
+          {
+            "commands": [
+              {
+                "openCommand": {
+                  "meta": {
+                    "enabled": true,
+                    "id": "0984255E-E2BD-4D5B-845A-1DFE681A73E3",
+                    "name": ""
+                  },
+                  "path": "https://www.apple.com"
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "752F5FB0-BCDE-4A47-93BD-71FC5CE02251",
+            "name": "Open apple.com",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "9D3BB328-A79F-4D84-BF9E-2A37E171F619",
+                    "key": "⇥",
+                    "modifiers": [
+                      "fn"
+                    ]
+                  },
+                  {
+                    "id": "AE80F119-8EDE-4522-88DC-674F8EEBDA50",
+                    "key": "A"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "openCommand": {
+                  "meta": {
+                    "enabled": true,
+                    "id": "23D4C9CF-91FA-42F4-B17F-7A4433E21558",
+                    "name": ""
+                  },
+                  "path": "https://www.github.com"
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "B578AACA-3805-4580-B4F3-A0F15768DAF3",
+            "name": "Open github.com",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "13C8D49B-D081-4ABE-BC89-A03AA69750B7",
+                    "key": "⇥",
+                    "modifiers": [
+                      "fn"
+                    ]
+                  },
+                  {
+                    "id": "8531C223-DA23-4229-8AB7-6A2CB8364D16",
+                    "key": "G"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "openCommand": {
+                  "meta": {
+                    "enabled": true,
+                    "id": "25932CAB-0C7C-47C9-8C36-D89D12E3994B",
+                    "name": ""
+                  },
+                  "path": "https://www.imdb.com"
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "601EE2EC-6F5B-46E6-876E-5FB774A648FC",
+            "name": "Open imdb.com",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "C1CBD1D1-B101-493F-BC08-7234ED26680C",
+                    "key": "⇥",
+                    "modifiers": [
+                      "fn"
+                    ]
+                  },
+                  {
+                    "id": "7638270E-3682-4208-B178-435246351A2E",
+                    "key": "I"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "color": "#3984F7",
+        "id": "B72A6956-18F1-4250-A4AC-71443B554C70",
+        "name": "Mail",
+        "rule": {
+          "allowedBundleIdentifiers": [
+            "com.apple.mail"
+          ],
+          "id": "38D36392-7F49-4324-84EF-76004F26098E"
+        },
+        "symbol": "folder",
+        "workflows": [
+          {
+            "commands": [
+              {
+                "textCommand": {
+                  "kind": {
+                    "insertText": {
+                      "_0": {
+                        "actions": [
+                          "insertEnter"
+                        ],
+                        "input": "Stay hungry, stay awesome!\n--------------------------\nxoxo\nSeif Kobrosly",
+                        "meta": {
+                          "enabled": true,
+                          "id": "CB1DF32E-E6CC-4F2B-BDEE-B3AF3FE2DEDD",
+                          "name": "Signature"
+                        },
+                        "mode": "Instant"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "06C1F920-4762-47D4-90F6-09AEB7326EC1",
+            "name": "Type mail signature",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "ACE7FC87-0CEB-4E80-A396-8DDFCF513299",
+                    "key": "S",
+                    "modifiers": [
+                      "fn",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "color": "#8839EF",
+        "id": "052BDFE6-E504-4505-9DB3-EC1F593D864A",
+        "name": "Hyper",
+        "symbol": "keyboard",
+        "workflows": [
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.mitchellh.ghostty",
+                    "bundleName": "Ghostty",
+                    "displayName": "Ghostty",
+                    "path": "/Applications/Ghostty.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "CD439C2D-ECEA-4864-A672-6332C4D1BEAC",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "0986FB71-CC22-468E-B999-6A2DCA5DF718",
+            "name": "Hyper T: Ghostty",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "48AD0A43-2654-4B7E-B995-0E9CBBE2258E",
+                    "key": "T",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "org.ladybird.Ladybird",
+                    "bundleName": "Ladybird",
+                    "displayName": "Ladybird",
+                    "path": "/Applications/Ladybird.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "53A78860-9E64-4ACB-A2A7-221192FBFFC6",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "B433BC4A-1B6C-4430-8729-8B39E90F4F2F",
+            "name": "Hyper B: Ladybird",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "8563D4FE-8690-414F-BD52-B144AE047DC9",
+                    "key": "B",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "dev.zed.Zed",
+                    "bundleName": "Zed",
+                    "displayName": "Zed",
+                    "path": "/Applications/Zed.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "608D064C-00F6-48DC-A741-D27D110D1156",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "C41192BB-3E8A-40A1-AFBB-ECD534FAD633",
+            "name": "Hyper E: Zed",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "3825540E-B785-4FF4-B31B-07AF7AC3C703",
+                    "key": "E",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.apple.dt.Xcode",
+                    "bundleName": "Xcode",
+                    "displayName": "Xcode",
+                    "path": "/Applications/Xcode.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "3779510A-4033-45E3-9113-7995F1541EFF",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "36C78B7B-C97D-4418-90E0-CC07FC6BBA4D",
+            "name": "Hyper X: Xcode",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "8D181FD4-2D58-40B5-BE79-9C4CC5DF5FC1",
+                    "key": "X",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "md.obsidian",
+                    "bundleName": "Obsidian",
+                    "displayName": "Obsidian",
+                    "path": "/Applications/Obsidian.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "739EE0FD-7400-48F6-89E5-22C5ACD2A10A",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "13E0FA66-E898-49E4-8232-ABFB3EBEE977",
+            "name": "Hyper O: Obsidian",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "CAE6A7A4-7A06-4FA5-8EEA-C5835A6545E0",
+                    "key": "O",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.apple.MobileSMS",
+                    "bundleName": "Messages",
+                    "displayName": "Messages",
+                    "path": "/System/Applications/Messages.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "CDBAC124-74A3-4927-A62D-0B9ADF312AB2",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "040BE393-10B4-4ED8-A8C2-AAB53E9505E2",
+            "name": "Hyper M: Messages",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "3E4B6B34-CBEA-4388-9D26-8F63714E03AE",
+                    "key": "M",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.bitwarden.desktop",
+                    "bundleName": "Bitwarden",
+                    "displayName": "Bitwarden",
+                    "path": "/Applications/Bitwarden.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "E763AF62-28EE-4C3D-8029-46F7E17F8F7F",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "211E3A22-6EBF-421B-B971-2283A820B009",
+            "name": "Hyper P: Bitwarden",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "56047C34-A861-4A7B-ADC9-7CCD266DEEAD",
+                    "key": "P",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.apple.finder",
+                    "bundleName": "Finder",
+                    "displayName": "Finder",
+                    "path": "/System/Library/CoreServices/Finder.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "A7C1C778-F222-4FDE-A29F-C4556050299E",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "15D4B0E7-FAE2-40DD-A884-B747CBE40599",
+            "name": "Hyper F: Finder",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "FFD1BA01-B82C-41F9-856F-4A97426A38BB",
+                    "key": "F",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "org.mozilla.thunderbird",
+                    "bundleName": "Thunderbird",
+                    "displayName": "Thunderbird",
+                    "path": "/Applications/Thunderbird.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "A0FD39F5-AEE1-45F0-A1FD-6B05D7E73286",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "0EFD65D6-E267-42B2-9AE1-E70FFED037A4",
+            "name": "Hyper I: Thunderbird",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "6C583675-40EE-4D27-BC60-527C0266510B",
+                    "key": "I",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.portkiller.app",
+                    "bundleName": "PortKiller",
+                    "displayName": "PortKiller",
+                    "path": "/Applications/PortKiller.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "96C62759-8C9E-49C6-945F-91FCA1E5E327",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "FFE1380F-C78B-4675-9BFC-583E353F2F23",
+            "name": "Hyper Q: PortKiller",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "02DFD5D2-6ED4-46C6-BA39-28B17254BCDD",
+                    "key": "Q",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.mitchellh.ghostty",
+                    "bundleName": "Ghostty",
+                    "displayName": "Ghostty",
+                    "path": "/Applications/Ghostty.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "AB341E27-3DCB-4A9A-9AF9-7E168060E43A",
+                    "name": ""
+                  }
+                }
+              },
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "dev.zed.Zed",
+                    "bundleName": "Zed",
+                    "displayName": "Zed",
+                    "path": "/Applications/Zed.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "0BC223E6-78A7-408F-B048-F51D2440AA62",
+                    "name": ""
+                  }
+                }
+              },
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "org.ladybird.Ladybird",
+                    "bundleName": "Ladybird",
+                    "displayName": "Ladybird",
+                    "path": "/Applications/Ladybird.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "9D2FE614-7173-4D0A-B0CF-B8575FFAE5D8",
+                    "name": ""
+                  }
+                }
+              },
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.tinyspeck.slackmacgap",
+                    "bundleName": "Slack",
+                    "displayName": "Slack",
+                    "path": "/Applications/Slack.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "372A6209-44EE-497E-877D-093CEA080F41",
+                    "name": ""
+                  }
+                }
+              },
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.microsoft.teams2",
+                    "bundleName": "Microsoft Teams",
+                    "displayName": "Microsoft Teams",
+                    "path": "/Applications/Microsoft Teams.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "BB9B1CD3-830A-4F9B-8E3F-41F9DBE69E4A",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "serial",
+            "id": "6C576C33-5296-453B-B6B5-AFF8048AA443",
+            "name": "Hyper W: Work setup",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "EED1A547-4D9B-4825-8271-90E91185F5DA",
+                    "key": "W",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "openCommand": {
+                  "meta": {
+                    "enabled": true,
+                    "id": "42A1DD94-7ACE-416A-B038-35596B2772DB",
+                    "name": ""
+                  },
+                  "path": "obsidian://new"
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "324C5480-A470-4CC0-A152-10EDA9B82982",
+            "name": "Hyper N: New Obsidian note",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "E946828D-FC3F-4D8A-9DF2-932EF9554FAA",
+                    "key": "N",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "commands": [
+              {
+                "applicationCommand": {
+                  "action": "open",
+                  "application": {
+                    "bundleIdentifier": "com.microsoft.teams2",
+                    "bundleName": "Microsoft Teams",
+                    "displayName": "Microsoft Teams",
+                    "path": "/Applications/Microsoft Teams.app"
+                  },
+                  "meta": {
+                    "enabled": true,
+                    "id": "5AD5D7A4-ACAE-4A44-B258-E25057196044",
+                    "name": ""
+                  }
+                }
+              }
+            ],
+            "execution": "concurrent",
+            "id": "3C3F2C74-A463-4CD1-9AEF-3051D9384B14",
+            "name": "Hyper K: Teams",
+            "trigger": {
+              "keyboardShortcuts": {
+                "shortcuts": [
+                  {
+                    "id": "F9C45EF2-1E61-4175-B495-E2DD7C2CC813",
+                    "key": "K",
+                    "modifiers": [
+                      "$",
+                      "^",
+                      "~",
+                      "@"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "id": "40A395AB-3CF9-4B37-9A9D-97E6A9C6DD07",
+    "name": "Default Configuration",
+    "userModes": []
+  }
+]

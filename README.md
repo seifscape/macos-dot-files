@@ -271,6 +271,8 @@ macos-dot-files/
 ├── mise/                   # .config/mise/config.toml
 ├── omniwm/                 # .config/omniwm/settings.toml — tiling WM
 ├── vicinae/                # .config/vicinae/settings.json — launcher
+├── keyboardcowboy/         # .config/keyboardcowboy/config.json — Hyper key bindings
+├── openphy/                # NuPhy Air75 V2 keymap profile (import in OpenPhy, not stowed)
 ├── homebrew/               # Brewfile
 └── scripts/                # dev-updates.sh
 ```
@@ -380,12 +382,13 @@ through `clip` rather than `pbcopy`, and paths use `$HOME`, never
 
 ## Desktop
 
-Two pieces, each running independently.
+Three pieces, each running independently.
 
 | Piece | Config | Role |
 |-------|--------|------|
 | **OmniWM** | `~/.config/omniwm/settings.toml` | tiling, workspaces, borders, quake terminal |
 | **Vicinae** | `~/.config/vicinae/settings.json` | launcher / command palette (`Ctrl+Space`) |
+| **Keyboard Cowboy** | `~/.config/keyboardcowboy/config.json` | Hyper key app shortcuts |
 
 OmniWM replaced AeroSpace, and absorbed JankyBorders along with it — both are
 uninstalled. It ships its own focus ring, so a separate borders daemon is
@@ -500,6 +503,50 @@ Spaces rather than replacing them.
 like six windows to any Accessibility-API window manager — the thing that made
 AeroSpace unusable here. OmniWM's own tabbed columns are the way around it:
 stop using `cmd-t`, and let the WM stack windows into a tab group it understands.
+
+### Hyper key
+
+Caps Lock on the NuPhy Air75 V2 does three jobs, set in the keyboard itself
+with [OpenPhy](https://github.com/georgkreimer/OpenPhy) over VIA, so it works with no software running:
+
+| Press | Sends |
+|-------|-------|
+| Tap Caps Lock | `Esc` |
+| Hold Caps Lock | Hyper (`⌃⌥⇧⌘`), keycode `HYPR_T(KC_ESC)` = `0x2F29` |
+| `Fn` + Caps Lock | Real Caps Lock |
+
+Hold Caps Lock a beat before the letter: it is a mod-tap, so a fast roll reads
+as `Esc` plus the letter. The profile is `openphy/air75_v2-hyper-fn-caps.json`;
+re-import it in OpenPhy after a keyboard reset. No firmware flash is involved.
+
+**Keyboard Cowboy** turns Hyper chords into actions. Its folder is stowed like
+OmniWM's (directory, not file), because it rewrites `config.json` on every
+change. Quit it before hand-editing the file, or it overwrites your edit.
+`backups/` stays local (gitignored).
+
+| Hyper + | Does |
+|---------|------|
+| `T` | Ghostty |
+| `B` | Ladybird |
+| `E` | Zed |
+| `X` | Xcode |
+| `O` | Obsidian |
+| `N` | New Obsidian note (`obsidian://new`) |
+| `M` | Messages |
+| `P` | Bitwarden |
+| `F` | Finder |
+| `I` | Thunderbird |
+| `K` | Teams |
+| `Q` | PortKiller |
+| `W` | Work setup: Ghostty, Zed, Ladybird, Slack, Teams |
+| `V` | Clipboard history (set in Droppy's own settings) |
+
+Only the keyboard claims Caps Lock: OmniWM's Hyper trigger stays `None` and
+Droppy's software Hyper key stays off. Why not the alternatives: the Hyper Key
+app only remaps Caps Lock, which the keyboard already does; a Hammerspoon Hyper
+spoon can do all of this but every binding is Lua; keyboard macros only type
+text. Skip Hyper with `.` `,` `/` — macOS reserves `⌃⌥⇧⌘` plus punctuation for
+diagnostics.
 
 ### Adding a window rule
 

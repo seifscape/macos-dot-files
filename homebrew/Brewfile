@@ -422,6 +422,8 @@ cask "iina"
 cask "image-optimizer"
 # iPhone management application
 cask "imazing"
+# Keyboard shortcut utility
+cask "keyboard-cowboy"
 # Container runtime that runs Docker images in a Linux VM
 cask "kiri"
 # Free and open-source painting and sketching program
