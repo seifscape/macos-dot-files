@@ -1,0 +1,4 @@
+ui:
+  theme: catppuccin_frappe
+  # Use the delta config in ~/.config/delta for the diff itself
+  useUserDeltaTheme: true

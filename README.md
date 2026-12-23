@@ -260,6 +260,7 @@ macos-dot-files/
 ├── nvim/                   # .config/nvim/ — LazyVim + Catppuccin + plugins
 ├── sheldon/                # .config/sheldon/plugins.toml
 ├── delta/                  # .config/delta/ — delta pager config (Catppuccin Frappé)
+├── diffnav/                # .config/diffnav/config.yml — Catppuccin Frappé, reuses the delta theme
 ├── starship/               # starship.toml — Catppuccin Mocha + Claude segment
 ├── ghostty/                # terminal config + Catppuccin icon + starfield shader
 ├── tmux/                   # .tmux.conf  .config/tmux/tmux.reset.conf
