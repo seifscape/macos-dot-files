@@ -5,6 +5,8 @@
 
 # --------- Homebrew ---------
 eval "$(/opt/homebrew/bin/brew shellenv)"
+# curl is keg-only; put it ahead of Apple's older /usr/bin/curl
+export PATH="/opt/homebrew/opt/curl/bin:$PATH"
 
 # --------- OrbStack ---------
 source ~/.orbstack/shell/init.zsh 2>/dev/null || :
