@@ -1,4 +1,2 @@
 theme = "catppuccin-frappe"
 visualizer = "ClassicPeak"
-eq_preset = "Flat"
-eq = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
