@@ -72,6 +72,8 @@ brew "cve-lite-cli"
 brew "darkline-cli"
 # Local searchable memory over the session histories of coding agents
 brew "deja-vu"
+# Git diff pager based on delta but with a file tree
+brew "diffnav"
 # Tool for exploring each layer in a docker image
 brew "dive"
 # Global DNS propagation checker TUI
@@ -534,6 +536,8 @@ cask "sony-ps-remote-play"
 cask "stablebar"
 # System monitor for the menu bar
 cask "stats"
+# Git client
+cask "sublime-merge"
 # Native database client for many database types
 cask "tablepro"
 # Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files

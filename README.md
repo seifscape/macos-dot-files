@@ -95,6 +95,7 @@ procs   tldr    ripgrep fd      jq
 | `gitui` | Rust-based TUI git client |
 | `gh dash` | GitHub PR/issue dashboard TUI (Catppuccin Frappé; `gh extension install dlvhdr/gh-dash`) |
 | `git-delta` | Syntax-highlighted diffs (Catppuccin Frappé) |
+| `diffnav` | delta with a file tree; the PR diff viewer in `gh dash` |
 | `mole` | macOS ultimate cleaner TUI |
 | `xcodes` | Install & switch Xcode versions |
 | `mint` | Swift CLI package manager |
@@ -273,6 +274,7 @@ macos-dot-files/
 ├── vicinae/                # .config/vicinae/settings.json — launcher
 ├── keyboardcowboy/         # .config/keyboardcowboy/config.json — Hyper key bindings
 ├── openphy/                # NuPhy Air75 V2 keymap profile (import in OpenPhy, not stowed)
+├── zed/                    # .config/zed/settings.json — Zed editor, Catppuccin Macchiato
 ├── homebrew/               # Brewfile
 └── scripts/                # dev-updates.sh
 ```

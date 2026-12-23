@@ -2,3 +2,4 @@
 git/.gitconfig.local
 *.bak
 keyboardcowboy/.config/keyboardcowboy/backups/
+zed/.config/zed/prompts/

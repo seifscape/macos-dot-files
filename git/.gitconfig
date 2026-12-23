@@ -2,16 +2,14 @@
 	path = ~/.gitconfig.local
 [core]
 	excludesfile = ~/.gitignore_global
-[difftool "sourcetree"]
-	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
-	path = 
-[mergetool "sourcetree"]
-	cmd = /Applications/Sourcetree.app/Contents/Resources/opendiff-w.sh \"$LOCAL\" \"$REMOTE\" -ancestor \"$BASE\" -merge \"$MERGED\"
-	trustExitCode = true
 [push]
 	autoSetupRemote = true
-[commit]
-	template = ~/.stCommitMsg
+[merge]
+	tool = smerge
+[mergetool]
+	keepBackup = false
+[mergetool "smerge"]
+	path = /Applications/Sublime Merge.app/Contents/SharedSupport/bin/smerge
 [include]
     path = ~/.config/delta-themes/catppuccin.gitconfig
     path = ~/.config/delta/delta.config
