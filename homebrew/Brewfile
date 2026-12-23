@@ -25,6 +25,7 @@ tap "philipparndt/mqtt-analyzer"
 tap "productdevbook/tap", trusted: true
 tap "simdjson/tap"
 tap "tw93/tap", trusted: { formulae: ["mole"] }
+tap "wzh4869/tap"
 tap "xcodesorg/made", trusted: { formulae: ["xcodes"] }
 # Apple Intelligence from the command-line, with OpenAi-compatible API server
 brew "apfel"
@@ -284,6 +285,8 @@ cask "android-studio"
 cask "anomaly-spaceman"
 # User-friendly GUI app for Homebrew
 cask "applite"
+# Move Mac apps and their data to external storage
+cask "wzh4869/tap/appports", trusted: true
 # Multi-track audio editor and recorder
 cask "audacity"
 # System and per-app audio capture tool
@@ -540,6 +543,8 @@ cask "sony-ps-remote-play"
 cask "stablebar"
 # System monitor for the menu bar
 cask "stats"
+# Menu bar and Dock monitor for Wi-Fi, battery, and volume
+cask "status-trio"
 # Git client
 cask "sublime-merge"
 # Native database client for many database types
