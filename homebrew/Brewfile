@@ -28,6 +28,8 @@ tap "simdjson/tap"
 tap "tw93/tap", trusted: { formulae: ["mole"] }
 tap "wzh4869/tap"
 tap "xcodesorg/made", trusted: { formulae: ["xcodes"] }
+# Headless AniCraft CLI and MCP server to inspect, render and export animations
+brew "anicraft-cli"
 # Apple Intelligence from the command-line, with OpenAi-compatible API server
 brew "apfel"
 # Download with resuming and segmented downloading
@@ -290,8 +292,6 @@ cask "applite"
 cask "wzh4869/tap/appports", trusted: true
 # Multi-track audio editor and recorder
 cask "audacity"
-# System and per-app audio capture tool
-cask "audioroute"
 # Invoice manager
 cask "billy"
 # Open source desktop password manager with encrypted vault and autofilling
@@ -434,6 +434,8 @@ cask "image-optimizer"
 cask "imazing"
 # Keyboard shortcut utility
 cask "keyboard-cowboy"
+# Find shortcuts for any installed application
+cask "keyclu"
 # Container runtime that runs Docker images in a Linux VM
 cask "kiri"
 # Free and open-source painting and sketching program
@@ -476,6 +478,8 @@ cask "notion"
 cask "obsidian"
 # Screen capture and recording tool
 cask "ohmyshot"
+# Semantic file search
+cask "omni"
 # Tiling window manager
 cask "omniwm"
 # Local-first, agent-native design tool
@@ -550,6 +554,8 @@ cask "stats"
 cask "status-trio"
 # Git client
 cask "sublime-merge"
+# Minimal GUI for AI code agents
+cask "t3-code"
 # Native database client for many database types
 cask "tablepro"
 # Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files
@@ -560,12 +566,16 @@ cask "tabularis"
 cask "tauon"
 # Screenshot and screen recording manager
 cask "tendedero"
+# Teleprompter that highlights scripts in real time as you speak
+cask "textream"
 # Menu bar manager
 cask "thaw"
 # Customizable timing of breaks
 cask "time-out"
 # Hand on a stick for pointing at things on the screen
 cask "tinyhand"
+# Markdown knowledgebase manager
+cask "tolaria"
 # Application launcher and command palette
 cask "vicinae"
 # Multimedia player
