@@ -6,6 +6,7 @@ tap "bjarneo/cliamp"
 tap "cameroncooke/axe"
 tap "darrylmorley/whatcable"
 tap "docker/tap", trusted: true
+tap "driceroland/tap"
 tap "duongductrong/snapzy", "https://github.com/duongductrong/Snapzy", trusted: true
 tap "emergetools/tap"
 tap "ender-wang/tap", trusted: { casks: ["edgemark"] }
@@ -525,6 +526,8 @@ cask "rscode"
 cask "docker/tap/sbx", trusted: true
 # Screenshot and screen recording tool
 cask "screendrop"
+# Browser with nothing in the way
+cask "driceroland/tap/search", trusted: true
 # Finder sidebar icon customiser
 cask "sidebarfavorites-manager"
 # Team communication and collaboration software
