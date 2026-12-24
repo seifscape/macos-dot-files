@@ -96,6 +96,7 @@ procs   tldr    ripgrep fd      jq
 | `gh dash` | GitHub PR/issue dashboard TUI (Catppuccin Frappé; `gh extension install dlvhdr/gh-dash`) |
 | `git-delta` | Syntax-highlighted diffs (Catppuccin Frappé) |
 | `diffnav` | delta with a file tree; the PR diff viewer in `gh dash` |
+| `glow` | Markdown in the terminal; `md file.md` uses the Catppuccin Frappé style |
 | `mole` | macOS ultimate cleaner TUI |
 | `xcodes` | Install & switch Xcode versions |
 | `mint` | Swift CLI package manager |
@@ -235,6 +236,9 @@ Set **JetBrains Mono Nerd Font** as your terminal font in Ghostty (already set i
 ### 6 — Manual steps
 
 ```bash
+# macOS settings (Dock, Finder, mouse, Xcode) and Touch ID for sudo
+./macos.sh
+
 # Catppuccin theme for git-delta
 git clone https://github.com/catppuccin/delta.git ~/.config/delta-themes
 
@@ -254,6 +258,8 @@ EOF
 macos-dot-files/
 ├── install.sh              # stows symlinks into ~/ (safe to re-run)
 ├── bootstrap.sh            # full new-machine setup
+├── macos.sh                # Dock, Finder, mouse and Xcode settings + Touch ID for sudo (run by hand)
+│                           # saves the original values in macos-restore.sh next to it, to undo (untracked)
 ├── zsh/                    # .zshrc  .zshenv  .zprofile
 │                           # .aliases  .exports  .functions  .zsh_bindings
 ├── git/                    # .gitconfig  .gitignore_global
@@ -261,6 +267,7 @@ macos-dot-files/
 ├── sheldon/                # .config/sheldon/plugins.toml
 ├── delta/                  # .config/delta/ — delta pager config (Catppuccin Frappé)
 ├── diffnav/                # .config/diffnav/config.yml — Catppuccin Frappé, reuses the delta theme
+├── glow/                   # .config/glow/clean.json — catppuccin/glamour Frappé without the ▓ heading blocks
 ├── starship/               # starship.toml — Catppuccin Mocha + Claude segment
 ├── ghostty/                # terminal config + Catppuccin icon + starfield shader
 ├── tmux/                   # .tmux.conf  .config/tmux/tmux.reset.conf

@@ -17,7 +17,7 @@ fi
 
 # ── stow packages ─────────────────────────────────────────────────────────
 PACKAGES=(zsh git nvim delta starship ghostty scripts homebrew btop atuin tmux gh-dash mise sheldon
-          omniwm vicinae keyboardcowboy aube fastfetch superfile cliamp zed diffnav)
+          omniwm vicinae keyboardcowboy aube fastfetch superfile cliamp zed diffnav glow)
 
 for pkg in "${PACKAGES[@]}"; do
   if [ -d "$DOTFILES_DIR/$pkg" ]; then
@@ -61,6 +61,9 @@ info "Set Claude Code statusLine to starship"
 # ── manual steps ──────────────────────────────────────────────────────────
 echo ""
 echo "${BOLD}Manual steps required on a new machine:${NC}"
+echo ""
+echo "  macOS settings and Touch ID for sudo:"
+echo "    ./macos.sh"
 echo ""
 echo "  TPM (tmux Plugin Manager):"
 echo "    git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm"
