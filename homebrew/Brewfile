@@ -100,6 +100,8 @@ brew "fastfetch"
 brew "fd"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# Headless FilmCraft CLI and MCP server to edit, render and export video projects
+brew "filmcraft-cli"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # Generate pixel-perfect macOS folder icons in the native style
@@ -290,6 +292,8 @@ cask "anomaly-spaceman"
 cask "applite"
 # Move Mac apps and their data to external storage
 cask "wzh4869/tap/appports", trusted: true
+# Video crafting engine
+cask "artcraft"
 # Multi-track audio editor and recorder
 cask "audacity"
 # Invoice manager
@@ -432,6 +436,8 @@ cask "iina"
 cask "image-optimizer"
 # iPhone management application
 cask "imazing"
+# Free and Open Source Video Editor
+cask "kdenlive"
 # Keyboard shortcut utility
 cask "keyboard-cowboy"
 # Find shortcuts for any installed application
