@@ -366,6 +366,8 @@ cask "figma"
 cask "filmcraft"
 # Per-application volume mixer, equalizer, and audio router
 cask "finetune"
+# Email client
+cask "flectar-mail"
 # Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
 # Geometric sans serif used in Google’s products and interfaces
@@ -408,12 +410,16 @@ cask "lab421/tap/forel", trusted: true
 cask "66hex/frame/frame", trusted: true
 # System monitor tool
 cask "ftop"
+# Menu bar app that sets the GPS location of a connected iPhone
+cask "geospoof-gps"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Free and open-source image editor
 cask "gimp"
 # Cross-platform Git credential storage for multiple hosting providers
 cask "git-credential-manager"
+# Git client for multi-repository projects
+cask "githalo"
 # Native client for GitHub Copilot
 cask "github-copilot-app"
 # Raw photo editor
@@ -560,8 +566,6 @@ cask "stats"
 cask "status-trio"
 # Git client
 cask "sublime-merge"
-# Minimal GUI for AI code agents
-cask "t3-code"
 # Native database client for many database types
 cask "tablepro"
 # Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files
