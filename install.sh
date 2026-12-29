@@ -58,6 +58,11 @@ merged=$(jq '.statusLine = {type: "command", command: "starship statusline claud
 print -r -- "$merged" > "$claude_settings"   # write in place: keeps the file's mode
 info "Set Claude Code statusLine to starship"
 
+# ── git filter ────────────────────────────────────────────────────────────
+# Used by .gitattributes. Filters live in .git/config, so each clone needs it.
+git -C "$DOTFILES_DIR" config filter.sortjson.clean "jq -S ."
+info "Set the sortjson git filter"
+
 # ── manual steps ──────────────────────────────────────────────────────────
 echo ""
 echo "${BOLD}Manual steps required on a new machine:${NC}"

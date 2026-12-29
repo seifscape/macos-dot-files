@@ -1,0 +1,2 @@
+# Keyboard Cowboy saves its JSON keys in random order; install.sh defines this filter.
+keyboardcowboy/.config/keyboardcowboy/config.json filter=sortjson
