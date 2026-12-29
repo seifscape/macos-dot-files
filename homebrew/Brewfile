@@ -556,8 +556,6 @@ cask "duongductrong/snapzy/snapzy"
 cask "snowhush"
 # Open-source time tracker
 cask "solidtime"
-# Application to control your PlayStation 4 or PlayStation 5
-cask "sony-ps-remote-play"
 # Configurable menu bar
 cask "stablebar"
 # System monitor for the menu bar
