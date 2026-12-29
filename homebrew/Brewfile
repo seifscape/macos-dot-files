@@ -216,6 +216,8 @@ brew "skip"
 brew "starship"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
+# Securely configure your Mac from the terminal
+brew "stronghold"
 # Modern and pretty fancy file manager for the terminal
 brew "superfile"
 # Tool to enforce Swift style and conventions
@@ -468,6 +470,8 @@ cask "macshot"
 cask "macshot-offline"
 # Menu bar toolbox
 cask "mactools"
+# AI inference engine
+cask "magnitude"
 # Disk cleaner and storage analyser
 cask "mangodisk"
 # Meet, chat, call, and collaborate in just one place
