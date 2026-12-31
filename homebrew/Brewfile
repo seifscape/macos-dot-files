@@ -6,7 +6,6 @@ tap "bjarneo/cliamp"
 tap "cameroncooke/axe"
 tap "darrylmorley/whatcable"
 tap "docker/tap", trusted: true
-tap "driceroland/tap"
 tap "duongductrong/snapzy", "https://github.com/duongductrong/Snapzy", trusted: true
 tap "emergetools/tap"
 tap "ender-wang/tap", trusted: { casks: ["edgemark"] }
@@ -162,6 +161,8 @@ brew "leaker"
 brew "libyaml"
 # Find what models run on your hardware
 brew "llmfit"
+# Fast, safe, gradually typed embeddable scripting language derived from Lua
+brew "luau"
 # Real-time power consumption monitor for Apple Silicon Macs
 brew "macpow"
 # Apple Silicon Monitor Top written in Go Lang
@@ -208,10 +209,14 @@ brew "railway"
 brew "rclone"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
+# Professional grade Roblox development tools
+brew "rojo"
 # Fast, configurable, shell plugin manager
 brew "sheldon"
 # Tool for building Swift apps for Android
 brew "skip"
+# SMART hard drive monitoring
+brew "smartmontools"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
@@ -360,6 +365,8 @@ cask "dotnet-sdk"
 cask "doughnut"
 # Drag and drop file shelf
 cask "droppy"
+# Design tool for user interfaces
+cask "elyx"
 # Cross-platform Text Expander written in Rust
 cask "espanso"
 # Collaborative team software
@@ -546,8 +553,6 @@ cask "rscode"
 cask "docker/tap/sbx", trusted: true
 # Screenshot and screen recording tool
 cask "screendrop"
-# Browser with nothing in the way
-cask "driceroland/tap/search", trusted: true
 # Finder sidebar icon customiser
 cask "sidebarfavorites-manager"
 # Team communication and collaboration software
@@ -560,6 +565,8 @@ cask "duongductrong/snapzy/snapzy"
 cask "snowhush"
 # Open-source time tracker
 cask "solidtime"
+# Live satellite imagery of Earth as desktop wallpaper
+cask "spaceeye"
 # Configurable menu bar
 cask "stablebar"
 # System monitor for the menu bar
