@@ -278,7 +278,6 @@ one key with `jq`. linux-dot-files sets the same key with a chezmoi `modify_` te
 |------|---------|
 | `lazygit` | TUI git client |
 | `lazydocker` | TUI Docker client |
-| `gitui` | Rust-based TUI git client |
 | `gh dash` | GitHub PR/issue dashboard TUI (Catppuccin Frappé; `gh extension install dlvhdr/gh-dash`) |
 | `git-delta` | Syntax-highlighted diffs (Catppuccin Frappé) |
 | `diffnav` | delta with a file tree; the PR diff viewer in `gh dash` |

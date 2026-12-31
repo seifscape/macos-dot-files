@@ -121,8 +121,6 @@ brew "git-pkgs"
 brew "git-xet"
 # Audit git repos for secrets
 brew "gitleaks"
-# Blazing fast terminal-ui for git written in rust
-brew "gitui"
 # Open-source GitLab command-line tool
 brew "glab"
 # Render markdown on the CLI
@@ -425,8 +423,6 @@ cask "ghostty"
 cask "gimp"
 # Cross-platform Git credential storage for multiple hosting providers
 cask "git-credential-manager"
-# Git client for multi-repository projects
-cask "githalo"
 # Native client for GitHub Copilot
 cask "github-copilot-app"
 # Raw photo editor
@@ -557,8 +553,6 @@ cask "screendrop"
 cask "sidebarfavorites-manager"
 # Team communication and collaboration software
 cask "slack"
-# Git client
-cask "smartgit@preview"
 # Native screenshots, recording, annotation, and editing from the menu bar
 cask "duongductrong/snapzy/snapzy"
 # Animated weather effects on the desktop
